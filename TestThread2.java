@@ -15,7 +15,7 @@ class Counter implements Runnable {
 
     public void run() {
         int first = -1;
-
+// test
         for (int i = 0; i < numbers.length; i++) {
 
             if (numbers[i] % 2 == 0) {
